@@ -1,5 +1,5 @@
 {% set name = "terraform" %}
-{% set version = "1.17.2" %}
+{% set version = "1.17.3" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://github.com/hashicorp/{{ name }}/archive/v{{ version }}.tar.gz
-  sha256: 281fe94bfc27634164bae0bc26d1eefeb9d5ee4a0ce616d950aba5a9ac8e5b42
+  sha256: ae0f7acfb79e9134081b58228c0e2b407d51c8e748c3791ba6c42fca1f3dcf4f
 
 build:
   number: 0
